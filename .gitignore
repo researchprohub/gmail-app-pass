@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.env
+venv/
+.venv/
+env/
+logs/
+data/accounts.json
+nuitka-crash-report.xml
+*.spec
+website/node_modules/
+website/.next/
